@@ -1,0 +1,5 @@
+Scikit-learn ==1.7.2
+Pandas ==2.3.3
+Numpy == 2.3.5
+fastapi
+uvicorn
